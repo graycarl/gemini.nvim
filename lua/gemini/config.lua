@@ -103,6 +103,7 @@ local default_completion_config = {
     local prompt = 'Below is the content of a %s file `%s`:\n'
         .. '```%s\n%s\n```\n\n'
         .. 'Suggest the most likely code at <cursor></cursor>.\n'
+        .. 'The suggestion lines should be limited up to 8 lines.\n'
         .. 'Wrap your response in ``` ```\n'
         .. 'eg.\n```\n```\n\n'
     local lines = vim.api.nvim_buf_get_lines(bufnr, 0, -1, false)
